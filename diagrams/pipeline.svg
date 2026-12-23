@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1265" height="890" viewBox="0 0 1265 890" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="1265" height="890" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#37474f"/></marker></defs>
+<text x="40" y="44" font-size="21" font-weight="bold" fill="#263238">Развёртывание, управление инфраструктурой и наблюдаемость</text>
+<text x="40" y="66" font-size="13" fill="#546e7a">Схема 2 к практической работе №14. Путь от коммита до работающей версии и обратная связь из эксплуатации</text>
+<rect x="40" y="96" width="200" height="62" rx="7" fill="#eceff1" stroke="#546e7a" stroke-width="1.6"/>
+<text x="140.0" y="116" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Разработчик</text>
+<text x="140.0" y="134" font-size="11" text-anchor="middle" fill="#546e7a">ветка и merge request</text>
+<rect x="266" y="96" width="240" height="62" rx="7" fill="#eceff1" stroke="#546e7a" stroke-width="1.6"/>
+<text x="386.0" y="116" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Git-репозиторий</text>
+<text x="386.0" y="134" font-size="11" text-anchor="middle" fill="#546e7a">ветка main защищена,</text>
+<text x="386.0" y="147" font-size="11" text-anchor="middle" fill="#546e7a">прямой push запрещён</text>
+<rect x="532" y="96" width="240" height="62" rx="7" fill="#eceff1" stroke="#546e7a" stroke-width="1.6"/>
+<text x="652.0" y="116" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Проверка изменений</text>
+<text x="652.0" y="134" font-size="11" text-anchor="middle" fill="#546e7a">обязательное ревью,</text>
+<text x="652.0" y="147" font-size="11" text-anchor="middle" fill="#546e7a">без одобрения merge закрыт</text>
+<rect x="920" y="96" width="280" height="62" rx="7" fill="#eceff1" stroke="#546e7a" stroke-width="1.6"/>
+<text x="1060.0" y="116" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Дежурный инженер</text>
+<text x="1060.0" y="134" font-size="11" text-anchor="middle" fill="#546e7a">принимает оповещения,</text>
+<text x="1060.0" y="147" font-size="11" text-anchor="middle" fill="#546e7a">запускает откат</text>
+<rect x="40" y="190" width="1160" height="150" rx="7" fill="none" stroke="#9e9e9e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="52" y="209" font-size="12.5" font-weight="bold" fill="#9e9e9e">CI/CD: сборка на каждый merge request, выкладка на коммит в main</text>
+<rect x="56" y="228" width="216" height="92" rx="7" fill="#e8f5e9" stroke="#3b8f45" stroke-width="1.6"/>
+<text x="164.0" y="248" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">1. Проверки</text>
+<text x="164.0" y="266" font-size="11" text-anchor="middle" fill="#546e7a">линтер, модульные</text>
+<text x="164.0" y="279" font-size="11" text-anchor="middle" fill="#546e7a">и интеграционные тесты</text>
+<text x="164.0" y="292" font-size="11" text-anchor="middle" fill="#546e7a">на тестовой базе</text>
+<rect x="286" y="228" width="216" height="92" rx="7" fill="#e8f5e9" stroke="#3b8f45" stroke-width="1.6"/>
+<text x="394.0" y="248" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">2. Сборка образа</text>
+<text x="394.0" y="266" font-size="11" text-anchor="middle" fill="#546e7a">docker build,</text>
+<text x="394.0" y="279" font-size="11" text-anchor="middle" fill="#546e7a">тег равен короткому</text>
+<text x="394.0" y="292" font-size="11" text-anchor="middle" fill="#546e7a">SHA коммита</text>
+<rect x="516" y="228" width="216" height="92" rx="7" fill="#e8f5e9" stroke="#3b8f45" stroke-width="1.6"/>
+<text x="624.0" y="248" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">3. Публикация</text>
+<text x="624.0" y="266" font-size="11" text-anchor="middle" fill="#546e7a">push в Container Registry,</text>
+<text x="624.0" y="279" font-size="11" text-anchor="middle" fill="#546e7a">сканирование образа</text>
+<text x="624.0" y="292" font-size="11" text-anchor="middle" fill="#546e7a">на уязвимости</text>
+<rect x="746" y="228" width="216" height="92" rx="7" fill="#e8f5e9" stroke="#3b8f45" stroke-width="1.6"/>
+<text x="854.0" y="248" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">4. Инфраструктура</text>
+<text x="854.0" y="266" font-size="11" text-anchor="middle" fill="#546e7a">terraform plan,</text>
+<text x="854.0" y="279" font-size="11" text-anchor="middle" fill="#546e7a">ручное подтверждение,</text>
+<text x="854.0" y="292" font-size="11" text-anchor="middle" fill="#546e7a">terraform apply</text>
+<rect x="976" y="228" width="208" height="92" rx="7" fill="#e8f5e9" stroke="#3b8f45" stroke-width="1.6"/>
+<text x="1080.0" y="248" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">5. Выкладка</text>
+<text x="1080.0" y="266" font-size="11" text-anchor="middle" fill="#546e7a">helm upgrade --atomic</text>
+<text x="1080.0" y="279" font-size="11" text-anchor="middle" fill="#546e7a">--timeout 5m,</text>
+<text x="1080.0" y="292" font-size="11" text-anchor="middle" fill="#546e7a">образ по тегу коммита</text>
+<rect x="90" y="388" width="300" height="84" rx="7" fill="#fff8e1" stroke="#c98a07" stroke-width="1.6"/>
+<text x="240.0" y="408" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Кластер stage</text>
+<text x="240.0" y="426" font-size="11" text-anchor="middle" fill="#546e7a">разворачивается автоматически,</text>
+<text x="240.0" y="439" font-size="11" text-anchor="middle" fill="#546e7a">проходит smoke-тесты</text>
+<text x="240.0" y="452" font-size="11" text-anchor="middle" fill="#546e7a">на копии схемы данных</text>
+<rect x="470" y="388" width="300" height="84" rx="7" fill="#fff8e1" stroke="#c98a07" stroke-width="1.6"/>
+<text x="620.0" y="408" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Кластер prod</text>
+<text x="620.0" y="426" font-size="11" text-anchor="middle" fill="#546e7a">по ручному подтверждению,</text>
+<text x="620.0" y="439" font-size="11" text-anchor="middle" fill="#546e7a">RollingUpdate: maxSurge 1,</text>
+<text x="620.0" y="452" font-size="11" text-anchor="middle" fill="#546e7a">maxUnavailable 0</text>
+<rect x="850" y="388" width="300" height="84" rx="7" fill="#fff8e1" stroke="#c98a07" stroke-width="1.6"/>
+<text x="1000.0" y="408" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Откат</text>
+<text x="1000.0" y="426" font-size="11" text-anchor="middle" fill="#546e7a">helm rollback на прошлую</text>
+<text x="1000.0" y="439" font-size="11" text-anchor="middle" fill="#546e7a">ревизию за 2–3 минуты,</text>
+<text x="1000.0" y="452" font-size="11" text-anchor="middle" fill="#546e7a">образы версий хранятся</text>
+<rect x="40" y="520" width="280" height="88" rx="7" fill="#f3e5f5" stroke="#7b3f9d" stroke-width="1.6"/>
+<text x="180.0" y="540" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Terraform (OpenTofu)</text>
+<text x="180.0" y="558" font-size="11" text-anchor="middle" fill="#546e7a">VPC и подсети, кластер,</text>
+<text x="180.0" y="571" font-size="11" text-anchor="middle" fill="#546e7a">PostgreSQL, Valkey, очереди,</text>
+<text x="180.0" y="584" font-size="11" text-anchor="middle" fill="#546e7a">бакеты, роли, DNS, алерты</text>
+<rect x="340" y="520" width="280" height="88" rx="7" fill="#f3e5f5" stroke="#7b3f9d" stroke-width="1.6"/>
+<text x="480.0" y="540" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Состояние Terraform</text>
+<text x="480.0" y="558" font-size="11" text-anchor="middle" fill="#546e7a">бакет Object Storage</text>
+<text x="480.0" y="571" font-size="11" text-anchor="middle" fill="#546e7a">с версионированием,</text>
+<text x="480.0" y="584" font-size="11" text-anchor="middle" fill="#546e7a">блокировка через YDB</text>
+<rect x="640" y="520" width="280" height="88" rx="7" fill="#f3e5f5" stroke="#7b3f9d" stroke-width="1.6"/>
+<text x="780.0" y="540" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Lockbox</text>
+<text x="780.0" y="558" font-size="11" text-anchor="middle" fill="#546e7a">пароли БД, токен SMS-шлюза,</text>
+<text x="780.0" y="571" font-size="11" text-anchor="middle" fill="#546e7a">ключ Карт; в репозитории</text>
+<text x="780.0" y="584" font-size="11" text-anchor="middle" fill="#546e7a">секретов нет</text>
+<rect x="940" y="520" width="260" height="88" rx="7" fill="#f3e5f5" stroke="#7b3f9d" stroke-width="1.6"/>
+<text x="1070.0" y="540" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Права на изменения</text>
+<text x="1070.0" y="558" font-size="11" text-anchor="middle" fill="#546e7a">сервисный аккаунт CI:</text>
+<text x="1070.0" y="571" font-size="11" text-anchor="middle" fill="#546e7a">push в реестр и обновление</text>
+<text x="1070.0" y="584" font-size="11" text-anchor="middle" fill="#546e7a">релизов, без прав на БД</text>
+<rect x="40" y="640" width="1160" height="140" rx="7" fill="none" stroke="#9e9e9e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="52" y="659" font-size="12.5" font-weight="bold" fill="#9e9e9e">Наблюдаемость: что сервис сообщает о себе после выкладки</text>
+<rect x="58" y="678" width="262" height="84" rx="7" fill="#fdecea" stroke="#c0392b" stroke-width="1.6"/>
+<text x="189.0" y="698" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Метрики</text>
+<text x="189.0" y="716" font-size="11" text-anchor="middle" fill="#546e7a">Monitoring и Managed Prometheus:</text>
+<text x="189.0" y="729" font-size="11" text-anchor="middle" fill="#546e7a">RPS, p95, ошибки 5xx,</text>
+<text x="189.0" y="742" font-size="11" text-anchor="middle" fill="#546e7a">длина очереди, лаг реплики</text>
+<rect x="336" y="678" width="262" height="84" rx="7" fill="#fdecea" stroke="#c0392b" stroke-width="1.6"/>
+<text x="467.0" y="698" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Журналы</text>
+<text x="467.0" y="716" font-size="11" text-anchor="middle" fill="#546e7a">fluent-bit собирает с подов</text>
+<text x="467.0" y="729" font-size="11" text-anchor="middle" fill="#546e7a">в Cloud Logging,</text>
+<text x="467.0" y="742" font-size="11" text-anchor="middle" fill="#546e7a">хранение 30 суток</text>
+<rect x="614" y="678" width="262" height="84" rx="7" fill="#fdecea" stroke="#c0392b" stroke-width="1.6"/>
+<text x="745.0" y="698" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Трассировка</text>
+<text x="745.0" y="716" font-size="11" text-anchor="middle" fill="#546e7a">OpenTelemetry и Jaeger,</text>
+<text x="745.0" y="729" font-size="11" text-anchor="middle" fill="#546e7a">сквозной идентификатор</text>
+<text x="745.0" y="742" font-size="11" text-anchor="middle" fill="#546e7a">запроса от ALB до базы</text>
+<rect x="892" y="678" width="292" height="84" rx="7" fill="#fdecea" stroke="#c0392b" stroke-width="1.6"/>
+<text x="1038.0" y="698" font-size="13" font-weight="bold" text-anchor="middle" fill="#1b2a33">Оповещения</text>
+<text x="1038.0" y="716" font-size="11" text-anchor="middle" fill="#546e7a">правила в Monitoring:</text>
+<text x="1038.0" y="729" font-size="11" text-anchor="middle" fill="#546e7a">ошибки выше 1%, p95 выше</text>
+<text x="1038.0" y="742" font-size="11" text-anchor="middle" fill="#546e7a">цели, рост очереди</text>
+<path d="M 240 127 L 266 127" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M 506 127 L 532 127" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M 652 158 L 652 228" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="654" y="186" width="75.19999999999999" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="658" y="196" font-size="10.5" fill="#263238">merge в main</text>
+<path d="M 272 274 L 286 274" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M 502 274 L 516 274" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M 732 274 L 746 274" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M 962 274 L 976 274" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M 1080 320 L 1080 356 L 240 356 L 240 388" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="556" y="340" width="164.79999999999998" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="560" y="350" font-size="10.5" fill="#263238">выкладка образа и манифестов</text>
+<path d="M 390 430 L 470 430" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="388" y="372" width="80.8" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="392" y="382" font-size="10.5" fill="#263238">подтверждение</text>
+<path d="M 770 430 L 850 430" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="768" y="372" width="97.6" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="772" y="382" font-size="10.5" fill="#263238">при росте ошибок</text>
+<path d="M 854 274 L 854 348 L 60 348 L 60 520" fill="none" stroke="#37474f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="62" y="490" width="103.19999999999999" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="66" y="500" font-size="10.5" fill="#263238">описывает ресурсы</text>
+<path d="M 320 564 L 340 564" fill="none" stroke="#37474f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<path d="M 700 472 L 700 520" fill="none" stroke="#37474f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="702" y="490" width="159.2" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="706" y="500" font-size="10.5" fill="#263238">читает секреты при выкладке</text>
+<path d="M 1184 300 L 1232 300 L 1232 564 L 1200 564" fill="none" stroke="#37474f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="1136" y="486" width="80.8" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="1140" y="496" font-size="10.5" fill="#263238">проверка прав</text>
+<path d="M 630 472 L 630 662 L 189 662 L 189 678" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="632" y="626" width="142.39999999999998" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="636" y="636" font-size="10.5" fill="#263238">метрики, журналы, трассы</text>
+<path d="M 1038 678 L 1038 652 L 1246 652 L 1246 118 L 1200 118" fill="none" stroke="#37474f" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="1038" y="634" width="120.0" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="1042" y="644" font-size="10.5" fill="#263238">оповещение дежурному</text>
+<path d="M 1200 140 L 1218 140 L 1218 412 L 1150 412" fill="none" stroke="#37474f" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<rect x="1048" y="396" width="103.19999999999999" height="14" fill="#ffffff" opacity="0.92"/>
+<text x="1052" y="406" font-size="10.5" fill="#263238">решение об откате</text>
+<text x="44" y="806" font-size="11.5" fill="#455a64">Разработчик не имеет прямого доступа к prod: изменения приходят только из CI, который работает от своего сервисного аккаунта.</text>
+<text x="44" y="825" font-size="11.5" fill="#455a64">Terraform описывает всё, кроме содержимого приложения: сеть, кластер, базы, очереди, бакеты, роли, записи DNS и правила оповещений.</text>
+<text x="44" y="844" font-size="11.5" fill="#455a64">Packer и Ansible в этом проекте не нужны: приложение едет в контейнерах, а узлы кластера пересоздаёт управляемый сервис из образов Yandex Cloud.</text>
+<text x="44" y="863" font-size="11.5" fill="#455a64">Секреты попадают в поды через External Secrets Operator из Lockbox, поэтому в Git и в образах их нет.</text>
+</svg>
